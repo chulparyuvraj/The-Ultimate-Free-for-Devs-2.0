@@ -66,6 +66,7 @@ A collection of public APIs that provide access to various data and utility func
 | **[REST Countries](https://restcountries.com/)** | Information about countries. | Displaying country-specific data in applications. | [Visit Site](https://restcountries.com/) |
 | **[NASA APIs](https://api.nasa.gov/)** | Access to NASA's vast data archives. | Educational projects, space-related applications. | [Visit Site](https://api.nasa.gov/) |
 | **[PokeAPI](https://pokeapi.co/)** | All the Pokémon data you'll ever need in one place. | Developing Pokémon-related games or applications. | [Visit Site](https://pokeapi.co/) |
+| **[TypeMatchup](https://www.typematchup.org/)** | Read-only Pokémon type and type-effectiveness data, including a name lookup API; no API key required. | Looking up a Pokémon's types for team builders and matchup tools. | [Visit Site](https://www.typematchup.org/) |
 
 ## Design & UI Resources
 
