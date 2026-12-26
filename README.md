@@ -27,6 +27,7 @@ This section lists powerful Artificial Intelligence and Large Language Model (LL
 | **[Hugging Face Inference API](https://huggingface.co/docs/api-inference/index)** | Access to thousands of open-source models for NLP, vision, and audio. | Free for many models, perfect for experimenting with diverse AI tasks. | [Visit Site](https://huggingface.co/docs/api-inference/index) |
 | **[OpenRouter](https://openrouter.ai/)** | Unified API for various LLMs, often includes free models. | Free access to select models (e.g., Mistral, Phi-3) for development. | [Visit Site](https://openrouter.ai/) |
 | **[SiliconFlow](https://www.siliconflow.com/)** | High-performance AI model inference. | Solid free tier for developers, focusing on speed and efficiency. | [Visit Site](https://www.siliconflow.com/) |
+| **[OpenCSG](https://opencsg.com/)** | OpenAI-compatible gateway for hosted language models. | Promotional TOKEN credits may be available through new-user or hackathon offers; time-limited and subject to eligibility, not a permanent free tier. | [API docs](https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart) · [Current event](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a) |
 
 ## Free Hosting & Deployment (Frontend & Fullstack)
 
