@@ -68,6 +68,7 @@ A collection of public APIs that provide access to various data and utility func
 | **[NASA APIs](https://api.nasa.gov/)** | Access to NASA's vast data archives. | Educational projects, space-related applications. | [Visit Site](https://api.nasa.gov/) |
 | **[PokeAPI](https://pokeapi.co/)** | All the Pokémon data you'll ever need in one place. | Developing Pokémon-related games or applications. | [Visit Site](https://pokeapi.co/) |
 | **[TypeMatchup](https://www.typematchup.org/)** | Read-only Pokémon type and type-effectiveness data, including a name lookup API; no API key required. | Looking up a Pokémon's types for team builders and matchup tools. | [Visit Site](https://www.typematchup.org/) |
+| **[OpuAs](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_ultimate_free_for_devs)** | Football live win probability, shot xG and pass networks API (REST + MCP). | Building football analytics, dashboards or AI agents; free 1,000 requests/day, no card, paid from $29/mo, no odds data. | [Visit Site](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_ultimate_free_for_devs) |
 
 ## Design & UI Resources
 
